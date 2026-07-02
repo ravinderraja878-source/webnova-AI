@@ -1,0 +1,21 @@
+# Dependency directories
+node_modules/
+
+# Build outputs
+/backend/target/
+/frontend/.next/
+/frontend/out/
+/frontend/build/
+
+# IDE files
+.vscode/
+.idea/
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Operating System files
+.DS_Store
+Thumbs.db
